@@ -1,0 +1,32 @@
+body {
+    font-family: Georgia, serif;
+    background: #1e2230;
+    color: #e8e6e3;
+    text-align: center;
+    padding: 40px;
+}
+
+button {
+    background: #d9a441;
+    color: #1e2230;
+    border: none;
+    padding: 14px 32px;
+    font-size: 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    margin: 20px 0;
+}
+
+button:hover { background: #f0b850; }
+
+#card {
+    max-width: 480px;
+    margin: 0 auto;
+    background: #2a2f42;
+    border-radius: 12px;
+    padding: 24px;
+    white-space: pre-wrap;
+    text-align: left;
+    font-family: "Courier New", monospace;
+    display: none;
+}
